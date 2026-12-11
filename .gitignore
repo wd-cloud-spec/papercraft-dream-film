@@ -1,0 +1,15 @@
+# 渲染中间产物（体积大，不入库）
+frames/
+frames2/
+frames3/
+frames_probe/
+video/
+audio/
+*.wav
+
+# 工具依赖
+tools/node_modules/
+__pycache__/
+*.pyc
+.DS_Store
+Thumbs.db

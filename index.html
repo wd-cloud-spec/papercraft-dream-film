@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>梦 / Dream · 纸片定格动画</title>
+<meta name="description" content="一部 85 秒的纸片定格动画：两个朋友、一次消失，和一场走进雪里的寻找。Three.js + papercraft，全部由代码实时生成。">
+<link rel="icon" href="data:,">
+<style>
+  html, body { margin: 0; height: 100%; overflow: hidden; background: #c9b27e; }
+  canvas { display: block; width: 100%; height: 100%; touch-action: none; cursor: grab; }
+  .hint { position: fixed; left: 50%; bottom: 16px; transform: translateX(-50%); font: italic 14px/1.3 Georgia, 'Times New Roman', serif;
+          color: #fff6e4; opacity: .85; letter-spacing: .03em; pointer-events: none; text-shadow: 0 1px 3px #5a3a20; }
+</style>
+<!-- "papercraft/" points at the folder that holds lib/ (and examples/): in your own project, wherever you copied them -->
+<script type="importmap">{ "imports": { "three": "./vendor/three.module.js", "papercraft/": "./" } }</script>
+</head>
+<body>
+<div class="hint" id="hint">方向键 / WASD 行走 · 拖拽环视 · 点击折平世界</div>
+<!-- 梦 / Dream：使用 papercraft（MIT）渲染骨架搭建的纸片定格动画。
+     scene.js 是短片本体；harness.js 是固定渲染骨架。
+     ?capture 隐藏提示 · ?still 固定机位 · ?size=1080x1920 切换画幅 -->
+<script type="module" src="./scene.js"></script>
+</body>
+</html>
